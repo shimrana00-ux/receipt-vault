@@ -2,6 +2,8 @@
 
 I kept losing track of when warranties expired, usually right after something broke. This is a small page for logging purchases — what you bought, where, what it cost, and how long the warranty runs — so you can see at a glance what is still covered and what is about to run out.
 
+**Play:** https://shimrana00-ux.github.io/receipt-vault/
+
 ![Receipt & Warranty Vault demo](demo.svg)
 
 ## What it does
